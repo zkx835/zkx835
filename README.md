@@ -4,21 +4,22 @@
 
 I'm a FinTech undergraduate exploring AI-native products, automation and interface design. I'm especially interested in how people make decisions with incomplete information, from everyday planning to financial services and early-stage ventures.
 
-## Selected projects
+## 在线体验 · Live demos
 
-| Project | Design question |
-| --- | --- |
-| [Hum Like MJ](https://github.com/zkx835/hum-like-mj) | Can you build a layered arrangement by humming one part at a time? |
-| [Linear Algebra Lab](https://github.com/zkx835/linear-algebra-lab) | How can a grader recognize different correct answers to the same problem? |
-| [Desk Todo](https://github.com/zkx835/desk-todo) | When a deadline is vague, what should a task assistant ask before scheduling it? |
-| [AgentVerse](https://github.com/zkx835/agentverse-desktop) | How do you make it clear which simulated agent receives a message? |
-| [Privacy Diary](https://github.com/zkx835/privacy-diary) | Can text fade out of view while leaving time to correct a typo? |
-| [MathTok Studio](https://github.com/zkx835/math-tok-studio) | How can narration set the timing of a mathematical animation? |
+点击第一列直接体验，最后一列查看源码和运行说明。  
+Open a demo in the first column or follow the source link for setup and limitations.
 
-## Interactive music
-
-- [Orbit](https://github.com/zkx835/orbit-sequencer) · 在四条圆环上编排节拍，导出 WAV 循环。Draw a four-track loop on a rotating record.
-- [Moonwake](https://github.com/zkx835/moonwake) · 在湖面点亮七盏灯，听它们串成一段旋律。Compose a seven-note phrase with floating lanterns.
+| 在线体验 · Try it | 试一试 · What to try | 源码 |
+| :--- | :--- | :--- |
+| **[Hum Like MJ ↗](https://zkx835.github.io/hum-like-mj/)** | 打开示例编曲，切换音色并导出 WAV · Arrange a melody | [Code](https://github.com/zkx835/hum-like-mj) |
+| **[Linear Algebra Lab ↗](https://zkx835.github.io/linear-algebra-lab/)** | 拖动向量，观察矩阵变换 · Explore linear maps | [Code](https://github.com/zkx835/linear-algebra-lab) |
+| **[留白 · Desk Todo ↗](https://zkx835.github.io/desk-todo/)** | 用示例拆分待办，让模糊时间留待确认 · Rule-based task board | [Code](https://github.com/zkx835/desk-todo) |
+| **[AgentVerse ↗](https://zkx835.github.io/agentverse-desktop/)** | 在模拟群聊中指定助手 · Simulated agent chat | [Code](https://github.com/zkx835/agentverse-desktop) |
+| **[防窥日记 · Privacy Diary ↗](https://zkx835.github.io/privacy-diary/)** | 用示例文字体验逐字消隐 · Temporary writing demo | [Code](https://github.com/zkx835/privacy-diary) |
+| **[MathTok Studio ↗](https://zkx835.github.io/math-tok-studio/)** | 按分镜看数学短片，试着交换运算顺序 · Interactive lesson | [Code](https://github.com/zkx835/math-tok-studio) |
+| **[Orbit ↗](https://zkx835.github.io/orbit-sequencer/)** | 在四条圆环上画节拍 · Build a music loop | [Code](https://github.com/zkx835/orbit-sequencer) |
+| **[Moonwake ↗](https://zkx835.github.io/moonwake/)** | 点亮七盏灯，听一段旋律 · Compose with lanterns | [Code](https://github.com/zkx835/moonwake) |
+| **[Tutor Ledger ↗](https://zkx835.github.io/tutor-ledger/)** | 自评后查看复习日期 · Review scheduler demo | [Code](https://github.com/zkx835/tutor-ledger) |
 
 我使用 AI 编程工具辅助开发。项目文档记录了可运行的功能、测试范围和仍待验证的假设。
 
