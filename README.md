@@ -20,7 +20,7 @@ Try the first nine projects in your browser. Jett Companion runs on Windows x64.
 | **[Orbit ↗](https://zkx835.github.io/orbit-sequencer/)** | 在四条圆环上画节拍 · Build a music loop | [Code](https://github.com/zkx835/orbit-sequencer) |
 | **[Moonwake ↗](https://zkx835.github.io/moonwake/)** | 点亮七盏灯，听一段旋律 · Compose with lanterns | [Code](https://github.com/zkx835/moonwake) |
 | **[Tutor Ledger ↗](https://zkx835.github.io/tutor-ledger/)** | 自评后查看复习日期 · Review scheduler demo | [Code](https://github.com/zkx835/tutor-ledger) |
-| **[捷风桌宠 · Jett Companion ↗](https://github.com/zkx835/JettCompanion)** | 双击打开 AI 对话泡，用 C、Q、E、X 触发技能 · Interactive desktop companion | [下载 Windows x64 · ZIP](https://raw.githubusercontent.com/zkx835/JettCompanion/main/JettCompanion-1.0.0-Windows-x64-Share.zip) |
+| **[捷风桌宠 · Jett Companion ↗](https://raw.githubusercontent.com/zkx835/JettCompanion/main/JettCompanion-1.0.0-Windows-x64-Share.zip)** | 下载 Windows x64 安装包，双击桌宠打开 AI 对话泡 · Interactive desktop companion | [Code](https://github.com/zkx835/JettCompanion) |
 
 我使用 AI 编程工具辅助开发。项目文档记录了可运行的功能、测试范围和仍待验证的假设。
 
