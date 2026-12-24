@@ -4,12 +4,12 @@
 
 I'm a FinTech undergraduate exploring AI-native products, automation and interface design. I'm especially interested in how people make decisions with incomplete information, from everyday planning to financial services and early-stage ventures.
 
-## 在线体验 · Live demos
+## 项目展示 · Projects
 
-点击第一列直接体验，最后一列查看源码和运行说明。  
-Open a demo in the first column or follow the source link for setup and limitations.
+前九个项目可以在线体验，捷风桌宠适用于 Windows x64。  
+Try the first nine projects in your browser. Jett Companion runs on Windows x64.
 
-| 在线体验 · Try it | 试一试 · What to try | 源码 |
+| 项目 · Project | 试一试 · What to try | 项目资料 · Details |
 | :--- | :--- | :--- |
 | **[Hum Like MJ ↗](https://zkx835.github.io/hum-like-mj/)** | 打开示例编曲，切换音色并导出 WAV · Arrange a melody | [Code](https://github.com/zkx835/hum-like-mj) |
 | **[Linear Algebra Lab ↗](https://zkx835.github.io/linear-algebra-lab/)** | 拖动向量，观察矩阵变换 · Explore linear maps | [Code](https://github.com/zkx835/linear-algebra-lab) |
@@ -20,6 +20,7 @@ Open a demo in the first column or follow the source link for setup and limitati
 | **[Orbit ↗](https://zkx835.github.io/orbit-sequencer/)** | 在四条圆环上画节拍 · Build a music loop | [Code](https://github.com/zkx835/orbit-sequencer) |
 | **[Moonwake ↗](https://zkx835.github.io/moonwake/)** | 点亮七盏灯，听一段旋律 · Compose with lanterns | [Code](https://github.com/zkx835/moonwake) |
 | **[Tutor Ledger ↗](https://zkx835.github.io/tutor-ledger/)** | 自评后查看复习日期 · Review scheduler demo | [Code](https://github.com/zkx835/tutor-ledger) |
+| **捷风桌宠 · Jett Companion** | 双击打开 AI 对话泡，用 C、Q、E、X 触发技能 · Interactive desktop companion | Windows x64 · 私有项目 |
 
 我使用 AI 编程工具辅助开发。项目文档记录了可运行的功能、测试范围和仍待验证的假设。
 
